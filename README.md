@@ -1,0 +1,2 @@
+# CSVFileListerForProcessFolders
+指定したディレクトリ内の各工程フォルダをスキャンし、存在するCSVファイルを一覧化して出力します。
